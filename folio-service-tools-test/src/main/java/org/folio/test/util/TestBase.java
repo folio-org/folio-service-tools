@@ -4,6 +4,7 @@ import static io.restassured.RestAssured.given;
 
 import static org.folio.test.util.TestUtil.STUB_TENANT;
 
+import io.netty.handler.codec.http.HttpHeaderValues;
 import java.util.HashMap;
 
 import com.github.tomakehurst.wiremock.common.Slf4jNotifier;
@@ -19,9 +20,8 @@ import io.restassured.response.ValidatableResponse;
 import io.restassured.specification.RequestSpecification;
 import io.vertx.core.Vertx;
 import io.vertx.ext.unit.TestContext;
-import org.apache.http.HttpHeaders;
-import org.apache.http.HttpStatus;
-import org.apache.http.entity.ContentType;
+import org.folio.HttpHeaders;
+import org.folio.HttpStatus;
 import org.junit.AfterClass;
 import org.junit.BeforeClass;
 import org.junit.Rule;
@@ -46,7 +46,7 @@ import org.folio.test.junit.TestStartLoggingRule;
 public class TestBase {
 
   protected static final Header JSON_CONTENT_TYPE_HEADER = new Header(HttpHeaders.CONTENT_TYPE,
-    ContentType.APPLICATION_JSON.getMimeType());
+    HttpHeaderValues.APPLICATION_JSON.toString());
 
   private static final String STUB_TOKEN = "TEST_OKAPI_TOKEN";
   protected static HashMap<String, String> configProperties = new HashMap<>();
