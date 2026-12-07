@@ -33,19 +33,19 @@
     <vertx.version>5.2.3</vertx.version>
     <raml-module-builder.version>36.0.1</raml-module-builder.version>
 
-    <spring-boot.version>4.1.2</spring-boot.version>
+    <spring-boot.version>4.2.0</spring-boot.version>
 
     <folio-spring-base.version>10.0.0</folio-spring-base.version>
 
     <!-- Test dependencies versions -->
-    <mockito.version>5.24.0</mockito.version>
+    <mockito.version>5.25.0</mockito.version>
     <wiremock.version>3.13.2</wiremock.version>
-    <rest-assured.version>6.3.0</rest-assured.version>
+    <rest-assured.version>7.0.0</rest-assured.version>
     <easy-random.version>6.0.1</easy-random.version>
 
     <!-- Plugins versions -->
     <jacoco-maven-plugin.version>0.8.16</jacoco-maven-plugin.version>
-    <versions-maven-plugin.version>2.25.1</versions-maven-plugin.version>
+    <versions-maven-plugin.version>2.25.3</versions-maven-plugin.version>
     <maven-compiler-plugin.version>3.16.0</maven-compiler-plugin.version>
     <maven-source-plugin.version>3.4.0</maven-source-plugin.version>
     <maven-surefire-plugin.version>3.6.1</maven-surefire-plugin.version>
@@ -90,6 +90,12 @@
       <dependency>
         <groupId>io.rest-assured</groupId>
         <artifactId>rest-assured</artifactId>
+        <version>${rest-assured.version}</version>
+        <scope>test</scope>
+      </dependency>
+      <dependency>
+        <groupId>io.rest-assured</groupId>
+        <artifactId>json-path-gpath</artifactId>
         <version>${rest-assured.version}</version>
         <scope>test</scope>
       </dependency>

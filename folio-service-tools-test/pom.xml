@@ -82,6 +82,11 @@
       <artifactId>rest-assured</artifactId>
       <scope>compile</scope>
     </dependency>
+    <dependency>
+      <groupId>io.rest-assured</groupId>
+      <artifactId>json-path-gpath</artifactId>
+      <scope>compile</scope>
+    </dependency>
   </dependencies>
 
 </project>
